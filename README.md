@@ -1,4 +1,18 @@
-## Hi there 👋
+# Halo, saya Al Amin Fisyabilillah 👋
+
+Programmer pemula yang sedang belajar coding.
+
+## Tentang saya
+- 🌱 Sedang belajar: [HTML, CSS, JavaScript]
+- 🎯 Target: [menjadi Web Developer]
+- 🤝 Terbuka untuk belajar bersama
+
+## Keahlian
+- [HTML dasar]
+- Git & GitHub (dasar)
+
+## Kontak
+- Email: alaminfisyabilillah@gmail.com
 
 <!--
 **alaminfisyabilillah/alaminfisyabilillah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
