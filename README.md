@@ -8,8 +8,9 @@ Programmer pemula yang sedang belajar coding.
 - 🤝 Terbuka untuk belajar bersama
 
 ## Keahlian
-- [HTML dasar]
+- HTML, CSS
 - Git & GitHub (dasar)
+- JavaScript (dasar)
 
 ## Kontak
 - Email: alaminfisyabilillah@gmail.com
